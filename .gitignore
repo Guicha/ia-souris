@@ -1,0 +1,8 @@
+__pycache__
+assets
+saves
+temp
+.idea
+*.png
+venv
+*.tfrecord
